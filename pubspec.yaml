@@ -1,0 +1,14 @@
+name: color_mixer
+description: A Flutter Color Mixer app using RGB sliders.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
